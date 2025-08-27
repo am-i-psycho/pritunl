@@ -142,3 +142,4 @@ sudo systemctl enable pritunl
 
 Please refer to the [`LICENSE`](LICENSE) file for a copy of the license.
 # pritunl
+# pritunl
